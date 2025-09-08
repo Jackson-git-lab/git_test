@@ -1,0 +1,208 @@
+body{
+    margin:0px;
+    padding: 0px;
+    background-color: blue;
+    border-radius: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: blue;
+    min-height: 50px;
+    gap: 15px;
+
+}
+.item{
+    flex-grow: 0;
+    padding: 20px;
+    flex-basis: 100px;
+    flex-shrink: 1;
+    order: 0;
+    align-self: auto; 
+    text-align: center;
+    font-weight: bold;
+       
+}
+.parametre{
+    flex-basis: 50px;
+    background-color: aliceblue;
+    padding: 3px;
+    margin: 10px;
+    border-radius: 20px;
+    
+}
+.solde{
+    background-color: blue;
+    padding: 20px;
+    margin-right: 0px;
+    align-items: center;
+    justify-content: center;
+    min-height: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    color: white;
+    font-size: xx-large;
+    flex-grow: 1;
+    font-weight: bold;
+    align-self: auto;
+}
+/* ..............................*/
+.legende{
+    
+    display: flex;
+    flex-direction: row;
+    margin: 0px;
+    padding: 20px;
+    flex-wrap: wrap;
+    flex: 1;
+    align-self: auto;
+    align-content: stretch;
+    justify-content: space-between;
+    align-items: center;
+}
+/* ........................*/
+.case-bleu{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 200px;
+    width: 300px;
+    background-color: rgb(42, 143, 238);
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    flex-wrap: wrap;
+    flex: 1;
+    box-shadow: 0px 4px 8px black;
+    align-self: auto;
+}
+.case1{
+    flex: auto;
+    border-radius: 2px;
+    background-color: rgb(240, 240, 245);
+    align-self: auto;
+
+}
+.blanc{
+    display: flex;
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+    padding: 20px;
+    margin-left: 0px;
+    margin-right: 0px;
+    align-self: auto;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    box-shadow: 0px 4px 8px black;
+    font-weight: bold;
+
+}
+.logo{
+    display: flex;
+    margin-right: 20px;
+    margin-top: 120px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    align-self: auto;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 8px black;
+    font-weight: bold;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+/* avatar*/
+.avatar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: white;
+    margin-top: -100px;
+    padding: 30px;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0px 4px 8px black;
+    gap: 20px;
+    align-content: stretch;
+}
+.avar{
+    display: flex;
+    flex: 1;
+    font-weight: bold;
+    align-self: auto;
+    border-radius: 60px;
+    box-shadow: 0px 4px 8px black;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    width: 80px;
+    
+
+}
+.t{
+    background-color: rgb(89, 165, 228);
+}
+.p{
+    background-color: rgb(240, 240, 129);
+}
+.b{
+    background-color: rgb(243, 130, 130);
+}
+.c{
+    background-color: pink;
+}
+.histo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: stretch;
+    align-self: auto;
+    align-items: start;
+    order: 0;
+    flex-wrap: wrap;
+    gap: 25px;
+    
+
+    padding: 10px;
+    padding-top: 0;
+    background-color: white;
+    box-shadow: 0px 4px 16px black;
+    min-height: 300px;
+    color: rgb(35, 104, 233);
+    font-weight: bold;
+    margin-top: -75px;
+   
+
+}
+.his{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex: 1;
+    align-self: auto;
+    align-content:stretch;
+    justify-content: space-between;
+    width: 100%;
+}
+.date{
+    margin: 0;
+    margin-top:-40px;
+    color: rgb(109, 106, 106);
+}
